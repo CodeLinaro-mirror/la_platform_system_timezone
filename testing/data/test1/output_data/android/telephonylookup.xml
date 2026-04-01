@@ -16,6 +16,8 @@
   <network mcc="310" mnc="470" country="gu"/>
   <network mcc="311" mnc="780" country="as"/>
   <network mcc="313" mnc="790" country="pr"/>
+  <network mcc="425" mnc="05" country="ps"/>
+  <network mcc="425" mnc="06" country="ps"/>
  </networks>
  <mobile_countries>
   <mobile_country mcc="202">
@@ -386,6 +388,12 @@
   </mobile_country>
   <mobile_country mcc="425">
    <country>il</country>
+   <override mnc="05">
+    <country>ps</country>
+   </override>
+   <override mnc="06">
+    <country>ps</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="426">
    <country>bh</country>

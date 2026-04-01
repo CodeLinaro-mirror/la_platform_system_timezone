@@ -135,6 +135,20 @@ networks:<
   countryIsoCode: "pr" # Puerto Rico
 >
 
+networks:<
+  # Jawwal Palestine  http://b/465940554
+  mcc: "425"
+  mnc: "05"
+  countryIsoCode: "ps" # Palestine
+>
+
+networks:<
+  # Oreedoo Palestine  http://b/465940554
+  mcc: "425"
+  mnc: "06"
+  countryIsoCode: "ps" # Palestine
+>
+
 # Countries / regions by Mobile Country Code (MCC).
 #
 # The table below is built from three main resources:
@@ -839,6 +853,17 @@ mobile_countries:<
 mobile_countries:<
     mcc: "425"
     countryIsoCodes: "il" # Israel (State of)
+
+    overrides:<
+        # Jawwal Palestine  http://b/465940554
+        mnc: "05"
+        countryIsoCodes: "ps" # Palestine
+    >
+    overrides:<
+        # Oreedoo Palestine  http://b/465940554
+        mnc: "06"
+        countryIsoCodes: "ps" # Palestine
+    >
 >
 
 mobile_countries:<
