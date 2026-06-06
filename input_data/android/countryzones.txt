@@ -25,7 +25,7 @@
 # a time zone for an Android device.
 
 # ianaVersion: The version of the IANA rules this file matches.
-ianaVersion:"2025b"
+ianaVersion:"2026b"
 
 # countries:
 #
@@ -853,7 +853,7 @@ countries:<
     alternativeIds: "Canada/Eastern"
   >
   timeZoneMappings:<
-    utcOffset:"-8:00"
+    utcOffset:"-7:00"
     id:"America/Vancouver"
     # 2.26M
     priority:2260
@@ -1184,6 +1184,9 @@ countries:<
 >
 
 # CYPRUS
+# Priorities assigned using:
+# https://en.wikipedia.org/wiki/List_of_cities,_towns_and_villages_in_Cyprus
+# Priority is based on city population.
 countries:<
   isoCode:"cy"
   defaultTimeZoneId:"Asia/Nicosia"
@@ -1191,10 +1194,14 @@ countries:<
     utcOffset:"2:00"
     id:"Asia/Nicosia"
     alternativeIds:"Europe/Nicosia"
+    # 255K
+    priority: 255
   >
   timeZoneMappings:<
     utcOffset:"2:00"
     id:"Asia/Famagusta"
+    # 40K
+    priority: 40
   >
 >
 

@@ -4,15 +4,20 @@
 
 --><telephony_lookup>
  <networks>
+  <network mcc="234" mnc="03" country="je"/>
+  <network mcc="234" mnc="36" country="im"/>
+  <network mcc="234" mnc="50" country="je"/>
+  <network mcc="234" mnc="55" country="je"/>
+  <network mcc="234" mnc="58" country="im"/>
+  <network mcc="244" mnc="14" country="ax"/>
+  <network mcc="310" mnc="110" country="gu"/>
+  <network mcc="310" mnc="140" country="gu"/>
   <network mcc="310" mnc="370" country="gu"/>
   <network mcc="310" mnc="470" country="gu"/>
   <network mcc="311" mnc="780" country="as"/>
-  <network mcc="234" mnc="55" country="je"/>
-  <network mcc="234" mnc="50" country="je"/>
-  <network mcc="234" mnc="03" country="je"/>
-  <network mcc="234" mnc="58" country="im"/>
-  <network mcc="234" mnc="36" country="im"/>
   <network mcc="313" mnc="790" country="pr"/>
+  <network mcc="425" mnc="05" country="ps"/>
+  <network mcc="425" mnc="06" country="ps"/>
  </networks>
  <mobile_countries>
   <mobile_country mcc="202">
@@ -74,6 +79,21 @@
   </mobile_country>
   <mobile_country mcc="234">
    <country>gb</country>
+   <override mnc="03">
+    <country>je</country>
+   </override>
+   <override mnc="36">
+    <country>im</country>
+   </override>
+   <override mnc="50">
+    <country>je</country>
+   </override>
+   <override mnc="55">
+    <country>je</country>
+   </override>
+   <override mnc="58">
+    <country>im</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="235">
    <country>gb</country>
@@ -89,6 +109,9 @@
   </mobile_country>
   <mobile_country mcc="244">
    <country>fi</country>
+   <override mnc="14">
+    <country>ax</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="246">
    <country>lt</country>
@@ -185,15 +208,33 @@
   </mobile_country>
   <mobile_country mcc="310">
    <country>us</country>
+   <override mnc="110">
+    <country>gu</country>
+   </override>
+   <override mnc="140">
+    <country>gu</country>
+   </override>
+   <override mnc="370">
+    <country>gu</country>
+   </override>
+   <override mnc="470">
+    <country>gu</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="311">
    <country>us</country>
+   <override mnc="780">
+    <country>as</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="312">
    <country>us</country>
   </mobile_country>
   <mobile_country mcc="313">
    <country>us</country>
+   <override mnc="790">
+    <country>pr</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="314">
    <country>us</country>
@@ -215,6 +256,11 @@
   </mobile_country>
   <mobile_country mcc="338">
    <country>jm</country>
+   <override mnc="05">
+    <country>jm</country>
+    <country>bb</country>
+    <country>bm</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="340" default="gp">
    <country>gp</country>
@@ -342,6 +388,12 @@
   </mobile_country>
   <mobile_country mcc="425">
    <country>il</country>
+   <override mnc="05">
+    <country>ps</country>
+   </override>
+   <override mnc="06">
+    <country>ps</country>
+   </override>
   </mobile_country>
   <mobile_country mcc="426">
    <country>bh</country>
